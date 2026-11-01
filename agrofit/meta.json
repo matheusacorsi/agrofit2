@@ -1,10 +1,10 @@
 {
   "schema_versao": 1,
-  "atualizado_em": "2026-10-08T08:26:02+00:00",
-  "verificado_em": "2026-10-08T08:31:18+00:00",
-  "produtos": 4403,
-  "linhas_no_csv_original": 280058,
+  "atualizado_em": "2026-11-01T15:32:47+00:00",
+  "verificado_em": "2026-11-01T15:32:47+00:00",
+  "produtos": 4431,
+  "linhas_no_csv_original": 281787,
   "fonte": "https://dados.agricultura.gov.br/dataset/sistema-de-agrotoxicos-fitossanitarios-agrofit",
   "url_csv": "https://dados.agricultura.gov.br/dataset/6c913699-e82e-4da3-a0a1-fb6c431e367f/resource/d30b30d7-e256-484e-9ab8-cd40974e1238/download/agrofitprodutosformulados.csv",
-  "hash_conteudo": "b1fe92f4bc0f1e58399316c14c41f7e4f3a90defd012ae5bb339c85075bb5801"
+  "hash_conteudo": "14c480824ead9e635037747f5357fd9a86c8c302e22a96330fe7f8a86a5c45dc"
 }
